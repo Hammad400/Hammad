@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 788" width="940" height="788">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#232526"/><stop offset="1" stop-color="#414345"/></linearGradient></defs>
+<rect width="940" height="788" fill="url(#g)"/>
+<circle cx="860" cy="80" r="160" fill="#fff" fill-opacity=".05"/><circle cx="60" cy="740" r="200" fill="#fff" fill-opacity=".05"/>
+<rect fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" x="320" y="200" width="300" height="200" rx="22"/><circle fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" cx="395" cy="280" r="30"/><path fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" d="M350 360c0-30 22-48 45-48s45 18 45 48M475 262h100M475 302h100M475 342h60"/>
+<text x="470" y="530" font-size="54" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#fff" text-anchor="middle"><tspan x="470" dy="0">ID Verification &amp;</tspan><tspan x="470" dy="66">Biometric Automation</tspan></text>
+<text x="470" y="656" font-size="32" font-family="Helvetica,Arial,sans-serif" fill="#fff" fill-opacity=".8" text-anchor="middle">YOLO · OCR · Face Recognition</text>
+</svg>

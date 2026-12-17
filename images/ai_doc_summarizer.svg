@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 788" width="940" height="788">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#355c7d"/><stop offset="1" stop-color="#6c5b7b"/></linearGradient></defs>
+<rect width="940" height="788" fill="url(#g)"/>
+<circle cx="860" cy="80" r="160" fill="#fff" fill-opacity=".05"/><circle cx="60" cy="740" r="200" fill="#fff" fill-opacity=".05"/>
+<path fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" d="M385 195h130l65 65v170H385z"/><path fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" d="M515 195v65h65M425 320h115M425 360h115M425 400h70"/>
+<text x="470" y="530" font-size="54" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#fff" text-anchor="middle"><tspan x="470" dy="0">Research &amp; Document</tspan><tspan x="470" dy="66">Summarization Agent</tspan></text>
+<text x="470" y="656" font-size="32" font-family="Helvetica,Arial,sans-serif" fill="#fff" fill-opacity=".8" text-anchor="middle">Python · Local LLM · PDF / DOCX</text>
+</svg>

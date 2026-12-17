@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 788" width="940" height="788">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e3c72"/><stop offset="1" stop-color="#2a5298"/></linearGradient></defs>
+<rect width="940" height="788" fill="url(#g)"/>
+<circle cx="860" cy="80" r="160" fill="#fff" fill-opacity=".05"/><circle cx="60" cy="740" r="200" fill="#fff" fill-opacity=".05"/>
+<path fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" d="M330 200h280a30 30 0 0 1 30 30v130a30 30 0 0 1-30 30H450l-70 60v-60h-50a30 30 0 0 1-30-30V230a30 30 0 0 1 30-30z"/><circle cx="400" cy="295" r="9" fill="#fff"/><circle cx="470" cy="295" r="9" fill="#fff"/><circle cx="540" cy="295" r="9" fill="#fff"/>
+<text x="470" y="530" font-size="54" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#fff" text-anchor="middle"><tspan x="470" dy="0">Generative AI Business</tspan><tspan x="470" dy="66">Bot</tspan></text>
+<text x="470" y="656" font-size="32" font-family="Helvetica,Arial,sans-serif" fill="#fff" fill-opacity=".8" text-anchor="middle">RAG · OpenAI · n8n</text>
+</svg>
